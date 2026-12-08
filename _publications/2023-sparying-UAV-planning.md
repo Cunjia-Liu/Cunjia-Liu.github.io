@@ -8,7 +8,7 @@ volume: "24"
 issue: "4"
 pages: "1497-1525"
 doi: "https://doi.org/10.1007/s11119-023-09999-3"
-thumbnail: "/images/papers/sprayingUAV.gif"
+thumbnail: "/images/papers/sprayingUAV.webp"
 video: 
 code: 
 tags: ["Agritech"]

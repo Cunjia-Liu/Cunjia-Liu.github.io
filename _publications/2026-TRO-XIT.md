@@ -7,6 +7,7 @@ year: 2026
 volume:
 pages:
 doi: "https://doi.org/10.1109/TRO.2026.3752250"
+paper_page: "https://malfazliu.github.io/xit/"
 thumbnail: "https://malfazliu.github.io/xit/assets/xit_overview.png"
 video: "https://youtu.be/j_Bmpg7GrNY"
 code: "https://github.com/malfazliu/XIT-Planner-Exploration-and-Exploitation-Informed-Trees-"

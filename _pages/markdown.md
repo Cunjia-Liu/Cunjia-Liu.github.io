@@ -2,6 +2,7 @@
 permalink: /markdown/
 title: "Professional services"
 author_profile: true
+published: false
 redirect_from: 
   - /md/
   - /markdown.html

@@ -8,7 +8,7 @@ volume: "21"
 issue: "2"
 pages: "1623-1637" 
 doi: "https://doi.org/10.1109/TASE.2023.3249651"
-thumbnail: "/images/papers/3GrobotGDM.gif"
+thumbnail: "/images/papers/3GrobotGDM.webp"
 video: "https://www.youtube.com/watch?v=crAJd4afW8c"
 code: "https://github.com/callum-rhodes/gabp_mapping"
 tags: ["GDM"]

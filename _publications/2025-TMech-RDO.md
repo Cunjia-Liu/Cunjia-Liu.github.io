@@ -7,7 +7,7 @@ year: 2025
 volume: 
 pages: 
 doi: "https://doi.org/10.1109/TMECH.2025.3577488"
-thumbnail: "/images/papers/RDO.gif"
+thumbnail: "/images/papers/RDO.webp"
 video: "https://youtu.be/9gKr13WTj-k"
 code: 
 tags: ["DOBC"]

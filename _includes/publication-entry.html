@@ -1,15 +1,20 @@
-{% include base_path %}
-
 <div class="publication-entry">
     {% if publication.thumbnail %}
     <div class="publication-thumbnail">
-      <img src="{{ publication.thumbnail }}" alt="Thumbnail for {{ publication.title }}">
+      <img src="{{ publication.thumbnail | escape }}" alt="Thumbnail for {{ publication.title | escape }}" loading="lazy" decoding="async">
     </div>
     {% endif %}
     
     <div class="publication-details">
         <!-- Title -->
-        <p class="publication-title">{{ publication.title }}</p>
+        {% assign paper_page = publication.paper_page | strip %}
+        <p class="publication-title">
+          {% if paper_page != empty %}
+            <a href="{{ paper_page | escape }}">{{ publication.title }}</a>
+          {% else %}
+            {{ publication.title }}
+          {% endif %}
+        </p>
     
         <!-- Authors -->
         <p class="publication-authors">
@@ -33,8 +38,9 @@
   
       <!-- Additional tag section -->
       <div class="publication-tags">
-        {% if publication.doi %}
-        <a class="tag tag-doi" href="https://doi.org/{{ publication.doi }}">DOI</a>
+        {% assign doi = publication.doi | strip | remove_first: "https://doi.org/" | remove_first: "http://doi.org/" %}
+        {% if doi != empty %}
+        <a class="tag tag-doi" href="https://doi.org/{{ doi | escape }}">DOI</a>
         {% endif %}
         {% if publication.video %}
         <a class="tag tag-video" href="{{ publication.video }}">Video</a>
@@ -48,5 +54,3 @@
       </div>
     </div>
   </div>
-  
-  

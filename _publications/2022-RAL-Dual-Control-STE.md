@@ -8,7 +8,7 @@ volume: "7"
 issues: "2"
 pages: "2274-2281"
 doi: "https://doi.org/10.1109/LRA.2022.3143890"
-thumbnail: "/images/papers/DualCtrlSTE.gif"
+thumbnail: "/images/papers/DualCtrlSTE.webp"
 video: "https://youtu.be/_Sou67QbVqo"
 code: 
 tags: ["STE"]
