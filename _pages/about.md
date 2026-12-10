@@ -1,38 +1,33 @@
 ---
 permalink: /
-title: "Welcome to my page"
-excerpt: "About me"
+title: "Cunjia Liu"
+excerpt: "Cunjia Liu's research at Loughborough University spans advanced control, Bayesian inference and autonomous decision-making, with a current focus on field robotics."
 author_profile: true
-redirect_from: 
+redirect_from:
   - /about/
   - /about.html
 ---
 
-{% include base_path %}
+I am Professor of Robotics and Autonomous Systems in the [Department of Aeronautical and Automotive Engineering](https://www.lboro.ac.uk/departments/aae/) at Loughborough University. I lead the [Loughborough University Centre for Autonomous Systems (LUCAS)](https://lucasresearch.co.uk/).
 
+My research began in advanced flight control and has grown to include Bayesian inference and decision-making under uncertainty. Alongside our fundamental work on robust and predictive control, we develop Bayesian methods that use partial, noisy observations to infer the hidden states of dynamical systems and quantify uncertainty in those estimates. Our planning methods draw on dual control and information theory to balance task performance with the expected value of information for future decisions.
 
-![image](/images/D5286-03.jpg)
+One current focus of our work is physical AI for field robotics. We bring together learning-based perception, probabilistic planning and feedback control to support dependable autonomy for aerial and ground robots in changing environments.
 
-I am currently a Professor of Robotics and Autonomous Systems at the [Department of Aeronautical and Automotive Engineering](https://www.lboro.ac.uk/departments/aae/) (AAE) at Loughborough University, and Head of [Loughborough University Centre for Autonomous Systems](https://sites.google.com/a/lucasresearch.co.uk/lucas-research/home) (LUCAS).
+![Cunjia Liu alongside aerial robots in the laboratory]({{ '/images/D5286-03.jpg' | relative_url }})
 
-I earned my PhD in autonomous aerial vehicles from the same department in 2011. After completing my PhD,  I worked briefly at Triumph Actuation & Motion Control Systems-UK Ltd as a control engineer, and then returned to LUCAS as a Research Associate. I joined the Department of AAE as an academic in 2013. 
+[Academic CV]({{ '/cv/' | relative_url }})
 
-Prior to joining Loughborough University, I obtained my MSc in Guidance, Navigation and Control (in 2008) and BEng in Control Engineering (in 2005) both from Beihang University (BUAA), China. 
-
-My research focuses on Robotics and Autonomous Systems, with the primary goal of developing advanced functionalities to facilitate and enhance their applications across various domains. I have gained extensive experience from supervising approximately 10 PhD students and working with 8 Postdoctoral Research Associates (PDRAs) in conducting high-quality research. Throughout my career, I have consistently attracted and successfully delivered multi-million pound [research projects](/projects) in the field of robotics and autonomous systems.
-
-> <i class="fa fa-exclamation-circle"></i> **Note** <br>
-> If you are interested in pursuing a PhD with me, please check [PhD funding info](https://www.lboro.ac.uk/study/postgraduate/fees-funding/research-degree-funding/) at the university website. There is always a potential to offer scholarships to exceptional candidates. If you find a synergy between your background, interests, and our [research]({{ '/research/' | relative_url }}), please do not hesitate to contact me.
-> For eligibility and current deadlines, see [Loughborough’s China Scholarship Council PhD funding guidance](https://www.lboro.ac.uk/study/postgraduate/fees-funding/research-degree-funding/china-scholarship-council/).
-
-[//]: # (* Application domain: Smart farming, CBRN defence, Environment monitoring, Infrastructure inspection, Intelligent mobility)
-
+> **Prospective PhD students**
+>
+> I welcome PhD enquiries in control, inference and robotics. If you would like to work with the group, [email me]({{ 'mailto:' | append: site.author.email }}) with a brief description of the question you would like to explore and how it connects to your experience. Loughborough lists [doctoral funding opportunities](https://www.lboro.ac.uk/study/postgraduate/fees-funding/research-degree-funding/) and [guidance for China Scholarship Council applicants](https://www.lboro.ac.uk/study/postgraduate/fees-funding/research-degree-funding/china-scholarship-council/).
 
 ### News
 
+- <img src="https://img.shields.io/badge/Nov-2026-orange" alt="Nov-2026" align="top"> Dr Kithmi Widanage joined LUCAS as a postdoctoral research associate to work on CANOPY and POME, both funded by Innovate UK.
 - <img src="https://img.shields.io/badge/Jan-2026-orange" alt = "Jan-2026" align="top"> Boliang Cai, graduating from Cardiff University, has joined LUCAS as a Post-Doc Research Associate working on agricultural robotics projects.
 - <img src="https://img.shields.io/badge/Oct-2025-blue" alt = "Oct-2025" align="top"> We’re pleased to welcome Dan Rowland and Yuchuan Jin to LUCAS, where they’ll work on information gathering and intelligent navigation for autonomous robots in agriculture scenarios.
-- <img src="https://img.shields.io/badge/Sep-2025-blue" alt = "Sep-2025" align="top"> A [Nature paper](https://www.nature.com/articles/s41586-025-09575-x) co-authored by Prof. Cunjia Liu introduces the Flying Toolbox — the first demonstration of mid-air tool exchange between drones, advancing the frontier of cooperative aerial manipulation. [Read More](https://www.lboro.ac.uk/news-events/news/2025/september/flying-toolbox/).
+- <img src="https://img.shields.io/badge/Sep-2025-blue" alt = "Sep-2025" align="top"> Our team demonstrated how two drones can exchange tools in mid-air. [Read the Loughborough research story](https://www.lboro.ac.uk/news-events/news/2025/september/flying-toolbox/).
 - <img src="https://img.shields.io/badge/April-2025-blue" alt = "April-2025" align="top"> Loughborough University hosted the [30th International Conference on Automation and Computing](https://cacsuk.co.uk/icac/) (ICAC 2025) on 27–29 August 2025.
 - <img src="https://img.shields.io/badge/Oct-2024-lightblue" alt = "Oct-2024" align="top"> The Horizon Europe project [AIGreenBots](https://cordis.europa.eu/project/id/101169330), funded by the MSCA Doctoral Networks programme, has started.
 - <img src="https://img.shields.io/badge/Oct-2024-lightblue" alt = "Oct-2024" align="top"> Mr Zhipeng Zhong has joined our group as a PhD student, working on autonomous ground robotics for horticulture applications.
