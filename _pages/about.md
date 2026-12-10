@@ -8,9 +8,9 @@ redirect_from:
   - /about.html
 ---
 
-I am Professor of Robotics and Autonomous Systems in the [Department of Aeronautical and Automotive Engineering](https://www.lboro.ac.uk/departments/aae/) at Loughborough University. I lead the [Loughborough University Centre for Autonomous Systems (LUCAS)](https://lucasresearch.co.uk/).
+I am Professor of Robotics and Autonomous Systems in the [Department of Aeronautical and Automotive Engineering](https://www.lboro.ac.uk/departments/aae/) at Loughborough University, where I lead the [Loughborough University Centre for Autonomous Systems (LUCAS)](https://lucasresearch.co.uk/).
 
-My research began in advanced flight control and has grown to include Bayesian inference and decision-making under uncertainty. Alongside our fundamental work on robust and predictive control, we develop Bayesian methods that use partial, noisy observations to infer the hidden states of dynamical systems and quantify uncertainty in those estimates. Our planning methods draw on dual control and information theory to balance task performance with the expected value of information for future decisions.
+My research began in advanced flight control and has grown to include Bayesian inference and decision-making under uncertainty. Alongside our fundamental work on robust and predictive control, we develop Bayesian methods to infer the hidden states of dynamical systems from partial, noisy observations and quantify the uncertainty in those estimates. We use that uncertainty to guide planning, drawing on dual control and information theory to weigh progress towards a goal against the value of gathering information for future decisions.
 
 One current focus of our work is physical AI for field robotics. We bring together learning-based perception, probabilistic planning and feedback control to support dependable autonomy for aerial and ground robots in changing environments.
 
@@ -20,14 +20,16 @@ One current focus of our work is physical AI for field robotics. We bring togeth
 
 > **Prospective PhD students**
 >
-> I welcome PhD enquiries in control, inference and robotics. If you would like to work with the group, [email me]({{ 'mailto:' | append: site.author.email }}) with a brief description of the question you would like to explore and how it connects to your experience. Loughborough lists [doctoral funding opportunities](https://www.lboro.ac.uk/study/postgraduate/fees-funding/research-degree-funding/) and [guidance for China Scholarship Council applicants](https://www.lboro.ac.uk/study/postgraduate/fees-funding/research-degree-funding/china-scholarship-council/).
+> My group currently has no funded PhD vacancies. When a funded position becomes available, we will advertise it on [Loughborough's PhD opportunities page](https://www.lboro.ac.uk/study/postgraduate/research-degrees/phd-opportunities/). Please apply through the relevant advert.
+>
+> Other routes include [China Scholarship Council (CSC) scholarships](https://www.lboro.ac.uk/study/postgraduate/fees-funding/research-degree-funding/china-scholarship-council/) and studentships available through some [dual award PhD programmes](https://www.lboro.ac.uk/services/doctoral-college/prospective/dual-award/). Each scheme lists its eligibility criteria and application process. The University also lists [other doctoral funding options](https://www.lboro.ac.uk/study/postgraduate/fees-funding/research-degree-funding/).
 
 ### News
 
 - <img src="https://img.shields.io/badge/Nov-2026-orange" alt="Nov-2026" align="top"> Dr Kithmi Widanage joined LUCAS as a postdoctoral research associate to work on CANOPY and POME, both funded by Innovate UK.
 - <img src="https://img.shields.io/badge/Jan-2026-orange" alt = "Jan-2026" align="top"> Boliang Cai, graduating from Cardiff University, has joined LUCAS as a Post-Doc Research Associate working on agricultural robotics projects.
 - <img src="https://img.shields.io/badge/Oct-2025-blue" alt = "Oct-2025" align="top"> We’re pleased to welcome Dan Rowland and Yuchuan Jin to LUCAS, where they’ll work on information gathering and intelligent navigation for autonomous robots in agriculture scenarios.
-- <img src="https://img.shields.io/badge/Sep-2025-blue" alt = "Sep-2025" align="top"> Our team demonstrated how two drones can exchange tools in mid-air. [Read the Loughborough research story](https://www.lboro.ac.uk/news-events/news/2025/september/flying-toolbox/).
+- <img src="https://img.shields.io/badge/Sep-2025-blue" alt = "Sep-2025" align="top"> Our collaborative work with researchers at Westlake University, published in *Nature*, showed how two drones can exchange tools in flight. [Read the Loughborough research story](https://www.lboro.ac.uk/news-events/news/2025/september/flying-toolbox/).
 - <img src="https://img.shields.io/badge/April-2025-blue" alt = "April-2025" align="top"> Loughborough University hosted the [30th International Conference on Automation and Computing](https://cacsuk.co.uk/icac/) (ICAC 2025) on 27–29 August 2025.
 - <img src="https://img.shields.io/badge/Oct-2024-lightblue" alt = "Oct-2024" align="top"> The Horizon Europe project [AIGreenBots](https://cordis.europa.eu/project/id/101169330), funded by the MSCA Doctoral Networks programme, has started.
 - <img src="https://img.shields.io/badge/Oct-2024-lightblue" alt = "Oct-2024" align="top"> Mr Zhipeng Zhong has joined our group as a PhD student, working on autonomous ground robotics for horticulture applications.
